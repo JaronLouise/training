@@ -1,0 +1,151 @@
+# ============================================
+# DATA FILES (DO NOT UPLOAD)
+# ============================================
+# Large dataset files - should be stored separately
+# Users need to download/place data themselves
+local/data/dataset/
+local/data/*.npy
+local/data/*.png
+
+# Keep small metadata CSV files (needed for code to work)
+# Explicitly include these - they're small and necessary
+!local/data/fold_splits.csv
+!local/data/master_patch_index.csv
+
+# ============================================
+# MODEL OUTPUTS (DO NOT UPLOAD)
+# ============================================
+# Trained models and outputs - can be regenerated
+local/outputs/
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*.tflite
+*.onnx
+
+# ============================================
+# PYTHON
+# ============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# pyenv
+.python-version
+
+# ============================================
+# OPERATING SYSTEM
+# ============================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# LOGS AND TEMPORARY FILES
+# ============================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+# ============================================
+# TENSORFLOW / ML SPECIFIC
+# ============================================
+# TensorBoard logs
+logs/
+tensorboard_logs/
+*.tfevents.*
+
+# Checkpoints (already covered above, but explicit)
+checkpoints/
+checkpoint/
+
+# ============================================
+# DATA SCIENCE / NOTEBOOKS
+# ============================================
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (general)
+*.csv.bak
+*.parquet
+*.feather
+
+# ============================================
+# MISC
+# ============================================
+# Backup files
+*.bak
+*.backup
+*~
+
+# Compressed files (if large)
+*.zip
+*.tar.gz
+*.rar
+
+# Environment variables
+.env
+.env.local
+.env.*.local
